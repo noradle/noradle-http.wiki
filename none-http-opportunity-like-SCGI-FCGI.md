@@ -1,7 +1,7 @@
 SCGI advantage over the old traditional CGI
 
 * SCGI use permanent SCGI server process, not start process for every request like CGI, overhead is saved
-* SCGI support distributed backend cross server machines, can use a cluster of backend SCGI server process
+* SCGI support distributed backend cross server machines, can use a cluster of backend SCGI server processes
 
 SCGI is more simple than CGI
 
