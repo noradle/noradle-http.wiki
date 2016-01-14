@@ -21,3 +21,7 @@ Input Stage
 * 路由策略：可以在 db 层确定是哪个 dbu，在 dbu.filter 中确定执行那个存储过程
 * 分析 www-url-encoded 格式数据，这个可以开发专用的 pl/sql 代码来分析
 * 分析 JSON 格式数据：这个 oracle12c 可以对 JSON 进行分析
+
+会话
+-----
+* 通过 signed cookie 保存会话中的认证信息，如用户名等等
